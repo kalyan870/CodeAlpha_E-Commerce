@@ -1,5 +1,7 @@
 # CodeAlpha E-Commerce
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FCodeAlpha_E-Commerce-181717?style=flat-square&logo=github)](https://github.com/kalyan870/CodeAlpha_E-Commerce) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/CodeAlpha_E-Commerce) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://codealpha-ecommerce-seven.vercel.app)
+
 A browser storefront and FastAPI API for a sample catalog, shopping cart, and orders. Clerk owns shopper identity; the API verifies Clerk session tokens. Neon stores products and orders. Product images are URL references only, so this prototype has no file-upload flow and does not use R2.
 **Live link:** [https://codealpha-ecommerce-seven.vercel.app](https://codealpha-ecommerce-seven.vercel.app)
 
