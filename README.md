@@ -5,6 +5,12 @@
 A browser storefront and FastAPI API for a sample catalog, shopping cart, and orders. Clerk owns shopper identity; the API verifies Clerk session tokens. Neon stores products and orders. Product images are URL references only, so this prototype has no file-upload flow and does not use R2.
 **Live link:** [https://codealpha-ecommerce-seven.vercel.app](https://codealpha-ecommerce-seven.vercel.app)
 
+## Storefront preview
+
+The live catalog below uses seeded demo products from the public deployment.
+
+![ShopWave storefront showing catalog filters and seeded product cards](docs/screenshots/shopwave-storefront.webp)
+
 ## Architecture
 
 ![CodeAlpha_E-Commerce architecture map](docs/images/codealpha-e-commerce-architecture.png)
